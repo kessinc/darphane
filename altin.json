@@ -1,5 +1,5 @@
 {
-    "son_guncelleme": "2026-11-29 20:57:02",
+    "son_guncelleme": "2026-12-01 03:13:36",
     "altin_ve_emtia": {
         "VND": {
             "orijinal_isim": "VND",
@@ -8,93 +8,93 @@
         },
         "GRAM_ALTIN": {
             "orijinal_isim": "gram-altin",
-            "alis": 5963.87,
-            "satis": 5964.82
+            "alis": 5909.55,
+            "satis": 5910.39
         },
         "CEYREK_ALTIN": {
             "orijinal_isim": "ceyrek-altin",
-            "alis": 9886.0,
-            "satis": 10171.0
+            "alis": 9782.0,
+            "satis": 9984.0
         },
         "YARIM_ALTIN": {
             "orijinal_isim": "yarim-altin",
-            "alis": 19771.0,
-            "satis": 20343.0
+            "alis": 19565.0,
+            "satis": 20029.0
         },
         "TAM_ALTIN": {
             "orijinal_isim": "tam-altin",
-            "alis": 39422.0,
-            "satis": 40257.0
+            "alis": 39010.0,
+            "satis": 39634.0
         },
         "ATA_ALTIN": {
             "orijinal_isim": "ata-altin",
-            "alis": 40513.0,
-            "satis": 41114.0
+            "alis": 40030.0,
+            "satis": 40542.0
         },
         "22_AYAR_BILEZIK": {
             "orijinal_isim": "22-ayar-bilezik",
-            "alis": 5517.01,
-            "satis": 5736.84
+            "alis": 5458.97,
+            "satis": 5664.74
         },
         "GUMUS": {
             "orijinal_isim": "gumus",
-            "alis": 71.34,
-            "satis": 71.44
+            "alis": 70.54,
+            "satis": 70.64
         },
         "GRAM_HAS_ALTIN": {
             "orijinal_isim": "gram-has-altin",
-            "alis": 5934.05,
-            "satis": 5935.0
+            "alis": 5880.0,
+            "satis": 5880.83
         },
         "CUMHURIYET_ALTINI": {
             "orijinal_isim": "cumhuriyet-altini",
-            "alis": 40513.0,
-            "satis": 41114.0
+            "alis": 40030.0,
+            "satis": 40542.0
         },
         "14_AYAR_ALTIN": {
             "orijinal_isim": "14-ayar-altin",
-            "alis": 3306.32,
-            "satis": 4480.79
+            "alis": 3270.6,
+            "satis": 4430.94
         },
         "18_AYAR_ALTIN": {
             "orijinal_isim": "18-ayar-altin",
-            "alis": 4192.0,
-            "satis": 4925.0
+            "alis": 4144.0,
+            "satis": 4845.0
         },
         "IKIBUCUK_ALTIN": {
             "orijinal_isim": "ikibucuk-altin",
-            "alis": 97344.0,
-            "satis": 98906.41
+            "alis": 96428.18,
+            "satis": 97995.98
         },
         "BESLI_ALTIN": {
             "orijinal_isim": "besli-altin",
-            "alis": 197121.6,
-            "satis": 200979.77
+            "alis": 195267.06,
+            "satis": 199129.75
         },
         "GREMSE_ALTIN": {
             "orijinal_isim": "gremse-altin",
-            "alis": 98251.0,
-            "satis": 100182.0
+            "alis": 97224.0,
+            "satis": 98935.0
         },
         "RESAT_ALTIN": {
             "orijinal_isim": "resat-altin",
-            "alis": 40513.0,
-            "satis": 41114.0
+            "alis": 40030.0,
+            "satis": 40542.0
         },
         "HAMIT_ALTIN": {
             "orijinal_isim": "hamit-altin",
-            "alis": 40513.0,
-            "satis": 41114.0
+            "alis": 40030.0,
+            "satis": 40542.0
         },
         "GRAM_PLATIN": {
             "orijinal_isim": "gram-platin",
-            "alis": 2172.73,
-            "satis": 2179.25
+            "alis": 2133.87,
+            "satis": 2138.74
         },
         "GRAM_PALADYUM": {
             "orijinal_isim": "gram-paladyum",
-            "alis": 1458.95,
-            "satis": 1466.52
+            "alis": 1446.56,
+            "satis": 1452.42
         }
     }
 }
