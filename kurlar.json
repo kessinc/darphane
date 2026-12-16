@@ -1,167 +1,167 @@
 {
-    "son_guncelleme": "2026-12-15 10:20:00",
+    "son_guncelleme": "2026-12-16 06:07:36",
     "resmi_tcmb_kurlari": {
         "USD": {
             "isim": "ABD DOLARI",
-            "alis": 51.1383,
-            "satis": 51.2305
+            "alis": 51.1632,
+            "satis": 51.2554
         },
         "AUD": {
             "isim": "AVUSTRALYA DOLARI",
-            "alis": 33.166,
-            "satis": 33.3823
+            "alis": 32.9137,
+            "satis": 33.1283
         },
         "DKK": {
             "isim": "DANİMARKA KRONU",
-            "alis": 7.353,
-            "satis": 7.3892
+            "alis": 7.3365,
+            "satis": 7.3725
         },
         "EUR": {
             "isim": "EURO",
-            "alis": 55.053,
-            "satis": 55.1522
+            "alis": 54.9301,
+            "satis": 55.029
         },
         "GBP": {
             "isim": "İNGİLİZ STERLİNİ",
-            "alis": 65.812,
-            "satis": 66.1551
+            "alis": 65.543,
+            "satis": 65.8847
         },
         "CHF": {
             "isim": "İSVİÇRE FRANGI",
-            "alis": 59.0112,
-            "satis": 59.3901
+            "alis": 58.834,
+            "satis": 59.2118
         },
         "SEK": {
             "isim": "İSVEÇ KRONU",
-            "alis": 4.8605,
-            "satis": 4.9108
+            "alis": 4.8282,
+            "satis": 4.8782
         },
         "CAD": {
             "isim": "KANADA DOLARI",
-            "alis": 35.4853,
-            "satis": 35.6453
+            "alis": 35.4123,
+            "satis": 35.572
         },
         "KWD": {
             "isim": "KUVEYT DİNARI",
-            "alis": 164.2939,
-            "satis": 166.4437
+            "alis": 164.1439,
+            "satis": 166.2917
         },
         "NOK": {
             "isim": "NORVEÇ KRONU",
-            "alis": 5.1095,
-            "satis": 5.1439
+            "alis": 5.0666,
+            "satis": 5.1007
         },
         "SAR": {
             "isim": "SUUDİ ARABİSTAN RİYALİ",
-            "alis": 13.6206,
-            "satis": 13.6451
+            "alis": 13.6306,
+            "satis": 13.6552
         },
         "JPY": {
             "isim": "JAPON YENİ",
-            "alis": 31.5295,
-            "satis": 31.7383
+            "alis": 31.5308,
+            "satis": 31.7396
         },
         "RON": {
             "isim": "RUMEN LEYİ",
-            "alis": 10.235,
-            "satis": 10.369
+            "alis": 10.218,
+            "satis": 10.3517
         },
         "RUB": {
             "isim": "RUS RUBLESİ",
-            "alis": 0.61185,
-            "satis": 0.61986
+            "alis": 0.614,
+            "satis": 0.62204
         },
         "CNY": {
             "isim": "ÇİN YUANI",
-            "alis": 7.6014,
-            "satis": 7.7009
+            "alis": 7.5951,
+            "satis": 7.6944
         },
         "PKR": {
             "isim": "PAKİSTAN RUPİSİ",
-            "alis": 0.18383,
-            "satis": 0.18623
+            "alis": 0.18391,
+            "satis": 0.18632
         },
         "QAR": {
             "isim": "KATAR RİYALİ",
-            "alis": 13.9478,
-            "satis": 14.1303
+            "alis": 13.9546,
+            "satis": 14.1372
         },
         "KRW": {
             "isim": "GÜNEY KORE WONU",
-            "alis": 0.03838,
-            "satis": 0.03888
+            "alis": 0.03796,
+            "satis": 0.03846
         },
         "AZN": {
             "isim": "AZERBAYCAN YENİ MANATI",
-            "alis": 29.9128,
-            "satis": 30.3042
+            "alis": 29.9273,
+            "satis": 30.3189
         },
         "AED": {
             "isim": "BİRLEŞİK ARAP EMİRLİKLERİ DİRHEMİ",
-            "alis": 13.8453,
-            "satis": 14.0265
+            "alis": 13.852,
+            "satis": 14.0333
         },
         "KZT": {
             "isim": "KAZAKİSTAN TENGESİ",
-            "alis": 0.10792,
-            "satis": 0.10933
+            "alis": 0.10884,
+            "satis": 0.11027
         }
     },
     "serbest_piyasa_kurlari": {
         "USD": {
             "isim": "Serbest Piyasa USD",
-            "alis": 51.2513,
-            "satis": 51.2635
+            "alis": 51.2749,
+            "satis": 51.2919
         },
         "EUR": {
             "isim": "Serbest Piyasa EUR",
-            "alis": 55.0964,
-            "satis": 55.1043
+            "alis": 55.1136,
+            "satis": 55.1312
         },
         "GBP": {
             "isim": "Serbest Piyasa GBP",
-            "alis": 65.8699,
-            "satis": 65.8779
+            "alis": 65.7601,
+            "satis": 65.7687
         },
         "CHF": {
             "isim": "Serbest Piyasa CHF",
-            "alis": 59.0384,
-            "satis": 59.0731
+            "alis": 58.9164,
+            "satis": 58.963
         },
         "CAD": {
             "isim": "Serbest Piyasa CAD",
-            "alis": 35.5172,
-            "satis": 35.533
+            "alis": 35.4893,
+            "satis": 35.5084
         },
         "RUB": {
             "isim": "Serbest Piyasa RUB",
-            "alis": 0.6167,
-            "satis": 0.6224
+            "alis": 0.617,
+            "satis": 0.618
         },
         "AED": {
             "isim": "Serbest Piyasa AED",
-            "alis": 13.9512,
-            "satis": 13.963
+            "alis": 13.9577,
+            "satis": 13.9707
         },
         "AUD": {
             "isim": "Serbest Piyasa AUD",
-            "alis": 33.0211,
-            "satis": 33.0394
+            "alis": 32.8877,
+            "satis": 32.9089
         },
         "DKK": {
             "isim": "Serbest Piyasa DKK",
-            "alis": 7.3627,
-            "satis": 7.3665
+            "alis": 7.3663,
+            "satis": 7.3692
         },
         "SEK": {
             "isim": "Serbest Piyasa SEK",
             "alis": 4.8533,
-            "satis": 4.8577
+            "satis": 4.8591
         },
         "NOK": {
             "isim": "Serbest Piyasa NOK",
-            "alis": 5.0764,
-            "satis": 5.0799
+            "alis": 5.0651,
+            "satis": 5.0715
         },
         "JPY": {
             "isim": "Serbest Piyasa JPY",
@@ -170,38 +170,38 @@
         },
         "KWD": {
             "isim": "Serbest Piyasa KWD",
-            "alis": 165.2749,
-            "satis": 165.8569
+            "alis": 165.283,
+            "satis": 165.8476
         },
         "SAR": {
             "isim": "Serbest Piyasa SAR",
-            "alis": 13.6524,
-            "satis": 13.6583
+            "alis": 13.6589,
+            "satis": 13.6716
         },
         "AZN": {
             "isim": "Serbest Piyasa AZN",
-            "alis": 30.1478,
-            "satis": 30.155
+            "alis": 30.1617,
+            "satis": 30.1717
         },
         "PKR": {
             "isim": "Serbest Piyasa PKR",
-            "alis": 0.1792,
-            "satis": 0.1913
+            "alis": 0.1799,
+            "satis": 0.1921
         },
         "QAR": {
             "isim": "Serbest Piyasa QAR",
-            "alis": 13.4871,
-            "satis": 14.5615
+            "alis": 14.0479,
+            "satis": 14.1025
         },
         "KRW": {
             "isim": "Serbest Piyasa KRW",
-            "alis": 0.0383,
-            "satis": 0.0383
+            "alis": 0.038,
+            "satis": 0.038
         },
         "KZT": {
             "isim": "Serbest Piyasa KZT",
-            "alis": 0.1097,
-            "satis": 0.1098
+            "alis": 0.11,
+            "satis": 0.11
         }
     }
 }
