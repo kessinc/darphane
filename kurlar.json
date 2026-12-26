@@ -1,5 +1,5 @@
 {
-    "son_guncelleme": "2026-12-25 19:02:37",
+    "son_guncelleme": "2026-12-26 17:51:13",
     "resmi_tcmb_kurlari": {
         "USD": {
             "isim": "ABD DOLARI",
@@ -110,8 +110,8 @@
     "serbest_piyasa_kurlari": {
         "USD": {
             "isim": "Serbest Piyasa USD",
-            "alis": 51.6111,
-            "satis": 51.6273
+            "alis": 51.6108,
+            "satis": 51.6242
         },
         "EUR": {
             "isim": "Serbest Piyasa EUR",
@@ -125,13 +125,13 @@
         },
         "CHF": {
             "isim": "Serbest Piyasa CHF",
-            "alis": 59.8598,
-            "satis": 59.8925
+            "alis": 59.8594,
+            "satis": 59.8889
         },
         "CAD": {
             "isim": "Serbest Piyasa CAD",
-            "alis": 35.9734,
-            "satis": 35.9923
+            "alis": 35.9707,
+            "satis": 35.9876
         },
         "RUB": {
             "isim": "Serbest Piyasa RUB",
@@ -140,23 +140,23 @@
         },
         "AED": {
             "isim": "Serbest Piyasa AED",
-            "alis": 14.0492,
-            "satis": 14.062
+            "alis": 14.0491,
+            "satis": 14.0612
         },
         "AUD": {
             "isim": "Serbest Piyasa AUD",
-            "alis": 33.6504,
-            "satis": 33.6713
+            "alis": 33.6451,
+            "satis": 33.6641
         },
         "DKK": {
             "isim": "Serbest Piyasa DKK",
-            "alis": 7.3894,
-            "satis": 7.3918
+            "alis": 7.3892,
+            "satis": 7.3917
         },
         "SEK": {
             "isim": "Serbest Piyasa SEK",
-            "alis": 4.9127,
-            "satis": 4.9189
+            "alis": 4.9125,
+            "satis": 4.9182
         },
         "NOK": {
             "isim": "Serbest Piyasa NOK",
@@ -175,13 +175,13 @@
         },
         "SAR": {
             "isim": "Serbest Piyasa SAR",
-            "alis": 13.7545,
-            "satis": 13.7616
+            "alis": 13.7544,
+            "satis": 13.7605
         },
         "AZN": {
             "isim": "Serbest Piyasa AZN",
-            "alis": 30.3595,
-            "satis": 30.369
+            "alis": 30.3593,
+            "satis": 30.3672
         },
         "PKR": {
             "isim": "Serbest Piyasa PKR",
@@ -191,12 +191,12 @@
         "QAR": {
             "isim": "Serbest Piyasa QAR",
             "alis": 13.6353,
-            "satis": 14.7317
+            "satis": 14.7308
         },
         "KRW": {
             "isim": "Serbest Piyasa KRW",
-            "alis": 0.0385,
-            "satis": 0.0385
+            "alis": 0.0387,
+            "satis": 0.0387
         },
         "KZT": {
             "isim": "Serbest Piyasa KZT",

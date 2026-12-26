@@ -1,5 +1,5 @@
 {
-    "son_guncelleme": "2026-12-25 19:02:40",
+    "son_guncelleme": "2026-12-26 17:51:15",
     "altin_ve_emtia": {
         "VND": {
             "orijinal_isim": "VND",
@@ -8,8 +8,8 @@
         },
         "GRAM_ALTIN": {
             "orijinal_isim": "gram-altin",
-            "alis": 6034.97,
-            "satis": 6036.07
+            "alis": 6034.77,
+            "satis": 6035.87
         },
         "CEYREK_ALTIN": {
             "orijinal_isim": "ceyrek-altin",
@@ -39,12 +39,12 @@
         "GUMUS": {
             "orijinal_isim": "gumus",
             "alis": 70.78,
-            "satis": 70.9
+            "satis": 70.89
         },
         "GRAM_HAS_ALTIN": {
             "orijinal_isim": "gram-has-altin",
-            "alis": 6004.8,
-            "satis": 6005.89
+            "alis": 6004.6,
+            "satis": 6005.69
         },
         "CUMHURIYET_ALTINI": {
             "orijinal_isim": "cumhuriyet-altini",
@@ -88,8 +88,8 @@
         },
         "GRAM_PLATIN": {
             "orijinal_isim": "gram-platin",
-            "alis": 2296.01,
-            "satis": 2304.54
+            "alis": 2295.94,
+            "satis": 2304.47
         },
         "GRAM_PALADYUM": {
             "orijinal_isim": "gram-paladyum",
