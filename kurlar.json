@@ -1,110 +1,110 @@
 {
-    "son_guncelleme": "2026-12-30 23:30:18",
+    "son_guncelleme": "2026-12-31 20:15:13",
     "resmi_tcmb_kurlari": {
         "USD": {
             "isim": "ABD DOLARI",
-            "alis": 51.608,
-            "satis": 51.701
+            "alis": 51.5993,
+            "satis": 51.6922
         },
         "AUD": {
             "isim": "AVUSTRALYA DOLARI",
-            "alis": 33.3805,
-            "satis": 33.5982
+            "alis": 33.3899,
+            "satis": 33.6076
         },
         "DKK": {
             "isim": "DANİMARKA KRONU",
-            "alis": 7.3163,
-            "satis": 7.3522
+            "alis": 7.297,
+            "satis": 7.3329
         },
         "EUR": {
             "isim": "EURO",
-            "alis": 54.7771,
-            "satis": 54.8758
+            "alis": 54.6376,
+            "satis": 54.7361
         },
         "GBP": {
             "isim": "İNGİLİZ STERLİNİ",
-            "alis": 65.5049,
-            "satis": 65.8464
+            "alis": 65.4415,
+            "satis": 65.7827
         },
         "CHF": {
             "isim": "İSVİÇRE FRANGI",
-            "alis": 59.329,
-            "satis": 59.7099
+            "alis": 59.0853,
+            "satis": 59.4646
         },
         "SEK": {
             "isim": "İSVEÇ KRONU",
-            "alis": 4.8592,
-            "satis": 4.9095
+            "alis": 4.8496,
+            "satis": 4.8998
         },
         "CAD": {
             "isim": "KANADA DOLARI",
-            "alis": 35.7179,
-            "satis": 35.879
+            "alis": 35.7166,
+            "satis": 35.8777
         },
         "KWD": {
             "isim": "KUVEYT DİNARI",
-            "alis": 165.3575,
-            "satis": 167.5213
+            "alis": 165.2764,
+            "satis": 167.4391
         },
         "NOK": {
             "isim": "NORVEÇ KRONU",
-            "alis": 5.145,
-            "satis": 5.1796
+            "alis": 5.1555,
+            "satis": 5.1902
         },
         "SAR": {
             "isim": "SUUDİ ARABİSTAN RİYALİ",
-            "alis": 13.7527,
-            "satis": 13.7774
+            "alis": 13.7451,
+            "satis": 13.7699
         },
         "JPY": {
             "isim": "JAPON YENİ",
-            "alis": 31.6872,
-            "satis": 31.897
+            "alis": 31.6779,
+            "satis": 31.8877
         },
         "RON": {
             "isim": "RUMEN LEYİ",
-            "alis": 10.182,
-            "satis": 10.3153
+            "alis": 10.1557,
+            "satis": 10.2886
         },
         "RUB": {
             "isim": "RUS RUBLESİ",
-            "alis": 0.61791,
-            "satis": 0.626
+            "alis": 0.60565,
+            "satis": 0.61357
         },
         "CNY": {
             "isim": "ÇİN YUANI",
-            "alis": 7.7025,
-            "satis": 7.8033
+            "alis": 7.6966,
+            "satis": 7.7973
         },
         "PKR": {
             "isim": "PAKİSTAN RUPİSİ",
-            "alis": 0.18586,
-            "satis": 0.18829
+            "alis": 0.18583,
+            "satis": 0.18826
         },
         "QAR": {
             "isim": "KATAR RİYALİ",
-            "alis": 14.0782,
-            "satis": 14.2625
+            "alis": 14.0707,
+            "satis": 14.2548
         },
         "KRW": {
             "isim": "GÜNEY KORE WONU",
-            "alis": 0.03852,
-            "satis": 0.03902
+            "alis": 0.03858,
+            "satis": 0.03908
         },
         "AZN": {
             "isim": "AZERBAYCAN YENİ MANATI",
-            "alis": 30.1875,
-            "satis": 30.5825
+            "alis": 30.1824,
+            "satis": 30.5773
         },
         "AED": {
             "isim": "BİRLEŞİK ARAP EMİRLİKLERİ DİRHEMİ",
-            "alis": 13.9727,
-            "satis": 14.1555
+            "alis": 13.9701,
+            "satis": 14.1529
         },
         "KZT": {
             "isim": "KAZAKİSTAN TENGESİ",
-            "alis": 0.11328,
-            "satis": 0.11476
+            "alis": 0.11249,
+            "satis": 0.11397
         }
     },
     "serbest_piyasa_kurlari": {}
